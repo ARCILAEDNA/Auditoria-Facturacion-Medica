@@ -10,6 +10,7 @@ Proyecto de análisis de datos de facturación de servicios de salud. Se desarro
 
 ## Panorama General
 ![Dashboard Panorama General](images/panorama_general.png)
+Captura de pantalla 2026-12-16 150428.png
 
 El valor total facturado es de $ 187.608.565, correspondiente a 3.687 servicios. Las entidades asumen el 95,26 % del valor, y el 88,77 % del valor está respaldado por factura. Marzo concentra la mayor facturación ($ 169 millones), y Laboratorio Clínico ($ 87 millones) e Imágenes Diagnósticas ($ 63 millones) son los centros de costo principales.
 
