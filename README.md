@@ -9,8 +9,7 @@ Open Here: [![Ver en Google Sheets](https://shields.io)](https://docs.google.com
 Proyecto de análisis de datos de facturación de servicios de salud. Se desarrolló una hoja de análisis en Excel con nueve numerales interpretados mediante tablas dinámicas y gráficos, y un dashboard en Power BI de dos páginas. El trabajo examina la distribución del valor facturado, los centros de costo, los contratos, los grupos de edad y la calidad de los datos.
 
 ## Panorama General
-![Dashboard Panorama General](images/panorama_general.png)
-Captura de pantalla 2026-12-16 150428.png
+<img width="1537" height="912" alt="image" src="https://github.com/user-attachments/assets/405fd431-e55d-4653-b437-a10090a8abbd" />
 
 El valor total facturado es de $ 187.608.565, correspondiente a 3.687 servicios. Las entidades asumen el 95,26 % del valor, y el 88,77 % del valor está respaldado por factura. Marzo concentra la mayor facturación ($ 169 millones), y Laboratorio Clínico ($ 87 millones) e Imágenes Diagnósticas ($ 63 millones) son los centros de costo principales.
 
