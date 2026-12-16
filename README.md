@@ -14,7 +14,7 @@ Proyecto de análisis de datos de facturación de servicios de salud. Se desarro
 El valor total facturado es de $ 187.608.565, correspondiente a 3.687 servicios. Las entidades asumen el 95,26 % del valor, y el 88,77 % del valor está respaldado por factura. Marzo concentra la mayor facturación ($ 169 millones), y Laboratorio Clínico ($ 87 millones) e Imágenes Diagnósticas ($ 63 millones) son los centros de costo principales.
 
 ## Análisis Detallado
-![Dashboard Análisis Detallado](images/analisis_detallado.png)
+<img width="1542" height="915" alt="image" src="https://github.com/user-attachments/assets/777cab47-12ef-413a-ac58-ff2831fdc77a" />
 
 Se identificaron 571 registros sin factura, por un valor de $ 21.062.107, de los cuales 484 pertenecen a Laboratorio Clínico. Los registros de valor cero representan el 6,37 %. Nueva EPS es el contrato con mayor valor facturado ($ 45 millones) y los adultos son el grupo de edad con mayor facturación ($ 100 millones).
 
